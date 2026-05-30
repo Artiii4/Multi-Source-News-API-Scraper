@@ -1,0 +1,1649 @@
+[
+  {
+    "date": "2025-01-01",
+    "rates": {
+      "EUR": 0.9
+    }
+  },
+  {
+    "date": "2025-01-01",
+    "rates": {
+      "EUR": 0.9
+    }
+  },
+  {
+    "date": "2025-01-01",
+    "rates": {
+      "EUR": 0.9
+    }
+  },
+  {
+    "date": "USD",
+    "rates": {
+      "EUR": 0.9
+    }
+  },
+  {
+    "date": "USD",
+    "rates": {
+      "EUR": 0.9
+    }
+  },
+  {
+    "date": "USD",
+    "rates": {
+      "EUR": 0.9
+    }
+  },
+  {
+    "date": "USD",
+    "rates": {
+      "EUR": 0.9
+    }
+  },
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {},
+  {
+    "date": "2025-01-01",
+    "rates": {
+      "EUR": 0.9
+    }
+  },
+  {},
+  {},
+  {
+    "date": "2025-01-01",
+    "rates": {
+      "EUR": 0.9
+    }
+  },
+  {},
+  {},
+  {
+    "date": "2025-01-01",
+    "rates": {
+      "EUR": 0.9
+    }
+  },
+  {
+    "location": {
+      "name": "Moscow",
+      "region": "Moscow City",
+      "country": "Russia",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "tz_id": "Europe/Moscow",
+      "localtime_epoch": 1760605959,
+      "localtime": "2025-10-16 12:12"
+    },
+    "current": {
+      "tempC": 3.1,
+      "condition": {
+        "text": "Light rain"
+      },
+      "windKph": 14.4,
+      "humidity": 93,
+      "lastUpdated": "2025-10-16 12:00",
+      "last_updated_epoch": 1760605200
+    }
+  },
+  {
+    "status": "ok",
+    "totalResults": 35,
+    "articles": [
+      {
+        "source": {
+          "name": "Axios"
+        },
+        "author": "Rebecca Falconer",
+        "title": "Trump proclaims Oct. 14 national day of remembrance for Charlie Kirk - Axios",
+        "url": "https://www.axios.com/2025/10/14/trump-charlie-kirk-national-day-remembrance-oct-14",
+        "publishedAt": "2025-10-15T07:16:44Z"
+      },
+      {
+        "source": {
+          "name": "Associated Press"
+        },
+        "author": "Fatima Hussein",
+        "title": "Social Security cost-of-living increase announcement delayed by government shutdown - AP News",
+        "url": "https://apnews.com/article/social-security-cpi-bureau-of-labor-statistics-cc44750abb0c3a5c2de45626891daa17",
+        "publishedAt": "2025-10-15T04:11:00Z"
+      },
+      {
+        "source": {
+          "name": "CNBC"
+        },
+        "author": "Melissa Repko",
+        "title": "Most U.S. consumers expect higher holiday prices and a weaker economy, survey finds - CNBC",
+        "url": "https://www.cnbc.com/2025/10/15/us-consumers-expect-high-prices-weak-economy-deloitte-survey-says.html",
+        "publishedAt": "2025-10-15T04:01:01Z"
+      },
+      {
+        "source": {
+          "name": "profootballrumors.com"
+        },
+        "author": "Connor Byrne",
+        "title": "Titans HC Rumors: Nagy, Smith, Brady - ProFootballRumors.com",
+        "url": "https://www.profootballrumors.com/2025/10/titans-hc-rumors-nagy-smith-brady",
+        "publishedAt": "2025-10-15T04:01:00Z"
+      },
+      {
+        "source": {
+          "name": "NPR"
+        },
+        "author": "The Associated Press",
+        "title": "Pennsylvania man pleads guilty in arson attack at governor’s mansion - NPR",
+        "url": "https://www.npr.org/2025/10/14/nx-s1-5574497/pennsylvania-guilty-plea-arson-attack-at-governor-mansion",
+        "publishedAt": "2025-10-15T03:58:48Z"
+      },
+      {
+        "source": {
+          "name": "Yahoo Entertainment"
+        },
+        "author": "Steven Goff",
+        "title": "Haji Wright delivers as USMNT beats Australia 2-1, but Christian Pulisic injury clouds win - Yahoo Sports",
+        "url": "https://sports.yahoo.com/soccer/breaking-news/article/haji-wright-delivers-as-usmnt-beats-australia-2-1-but-christian-pulisic-injury-clouds-win-030458411.html",
+        "publishedAt": "2025-10-15T03:04:58Z"
+      },
+      {
+        "source": {
+          "name": "ABC News"
+        },
+        "author": "ABC News - Breaking News, Latest News and Videos",
+        "title": "Major airports refuse to show DHS Secretary Kristi Noem\u0027s video blaming Democrats for the government shutdown - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://abcnews.go.com/US/major-airports-refuse-show-dhs-secretary-kristi-noems/story?id\\\\u003d126532056",
+        "publishedAt": "2025-10-15T02:09:44Z"
+      },
+      {
+        "source": {
+          "name": "CBS News"
+        },
+        "author": "Joe  Walsh",
+        "title": "Trump administration revokes 6 visas over comments about Charlie Kirk - CBS News",
+        "url": "https://www.cbsnews.com/news/trump-administration-revokes-visas-charlie-kirk/",
+        "publishedAt": "2025-10-15T02:03:52Z"
+      },
+      {
+        "source": {
+          "name": "WKMG News 6 \u0026 ClickOrlando"
+        },
+        "author": "Anthony Talcott",
+        "title": "Dead body reported near Disney World, deputies say - WKMG",
+        "url": "https://www.clickorlando.com/news/local/2025/10/15/dead-body-reported-near-disney-world-deputies-say/",
+        "publishedAt": "2025-10-15T01:53:38Z"
+      },
+      {
+        "source": {
+          "name": "Associated Press"
+        },
+        "title": "New York health officials confirm state’s first locally acquired case of chikungunya virus - AP News",
+        "url": "https://apnews.com/article/chikungunya-virus-case-new-york-long-island-24beff9662b5070e28a471a61602e051",
+        "publishedAt": "2025-10-15T00:47:00Z"
+      },
+      {
+        "source": {
+          "name": "Hollywood Reporter"
+        },
+        "author": "McKinley Franklin",
+        "title": "‘Dancing With the Stars’ Celebrates Dedication Night: See All the Scores, Who Went Home (Updating Live) - The Hollywood Reporter",
+        "url": "http://www.hollywoodreporter.com/tv/tv-news/dancing-with-the-stars-season-34-episode-5-scores-elimination-1236400989/",
+        "publishedAt": "2025-10-15T00:22:30Z"
+      },
+      {
+        "source": {
+          "name": "The Washington Post"
+        },
+        "author": "Elahe Izadi, Ethan Beck",
+        "title": "D’Angelo, R\u0026B visionary and godfather of neo-soul, dies at 51 - The Washington Post",
+        "url": "https://www.washingtonpost.com/obituaries/2025/10/14/dangelo-dead/",
+        "publishedAt": "2025-10-15T00:19:06Z"
+      },
+      {
+        "source": {
+          "name": "Spaceanddefense.io"
+        },
+        "author": "SnD_admin",
+        "title": "Starship Flight 11 achieves new milestones in return, re-entry and landing performance - space \u0026 defense",
+        "url": "https://spaceanddefense.io/starship-flight-11-achieves-new-milestones-in-return-re-entry-and-landing-performance/",
+        "publishedAt": "2025-10-15T00:14:55Z"
+      },
+      {
+        "source": {
+          "name": "Associated Press"
+        },
+        "author": "Michelle L. Price, Konstantin Toropin",
+        "title": "US kills 6 people in strike on boat accused of carrying drugs near Venezuela, Trump says - AP News",
+        "url": "https://apnews.com/article/trump-cartels-drugs-venezuela-boat-strike-af1a784864268707a76755a98615563e",
+        "publishedAt": "2025-10-14T23:46:00Z"
+      },
+      {
+        "source": {
+          "name": "The Washington Post"
+        },
+        "author": "Victoria Bisset",
+        "title": "Israel names 4 deceased hostages as Hamas hands over 4 more bodies - The Washington Post",
+        "url": "https://www.washingtonpost.com/world/2025/10/14/hamas-gaza-israel-hostages-killed/",
+        "publishedAt": "2025-10-14T23:33:12Z"
+      },
+      {
+        "source": {
+          "name": "Samsung.com"
+        },
+        "author": "Samsung U.S. Newsroom",
+        "title": "Samsung Galaxy Event: Worlds Wide Open — A New Era of Multimodal AI - samsung.com",
+        "url": "https://news.samsung.com/us/samsung-galaxy-event-worlds-wide-open-a-new-era-of-multimodal-ai",
+        "publishedAt": "2025-10-14T23:02:20Z"
+      },
+      {
+        "source": {
+          "name": "Salt Lake Tribune"
+        },
+        "title": "‘His calling is not by chance’ — Scholars, members respond to Dallin Oaks as new LDS leader and new First Presidency - The Salt Lake Tribune",
+        "url": "https://www.sltrib.com/religion/2025/10/14/reactions-oaks-new-lds-leader-new/",
+        "publishedAt": "2025-10-14T23:00:43Z"
+      },
+      {
+        "source": {
+          "name": "TechCrunch"
+        },
+        "author": "Kirsten Korosec",
+        "title": "EVs take a backseat in Stellantis’ $13B US investment plan - TechCrunch",
+        "url": "https://techcrunch.com/2025/10/14/evs-take-a-backseat-in-stellantis-13b-u-s-investment-plan/",
+        "publishedAt": "2025-10-14T22:36:36Z"
+      }
+    ]
+  },
+  {
+    "date": "2025-10-16",
+    "rates": {
+      "USD": 1.0,
+      "AED": 3.67,
+      "AFN": 66.35,
+      "ALL": 83.28,
+      "AMD": 382.96,
+      "ANG": 1.79,
+      "AOA": 921.13,
+      "ARS": 1373.5,
+      "AUD": 1.54,
+      "AWG": 1.79,
+      "AZN": 1.7,
+      "BAM": 1.68,
+      "BBD": 2.0,
+      "BDT": 121.8,
+      "BGN": 1.68,
+      "BHD": 0.376,
+      "BIF": 2950.72,
+      "BMD": 1.0,
+      "BND": 1.3,
+      "BOB": 6.94,
+      "BRL": 5.46,
+      "BSD": 1.0,
+      "BTN": 88.01,
+      "BWP": 13.67,
+      "BYN": 3.29,
+      "BZD": 2.0,
+      "CAD": 1.4,
+      "CDF": 2273.05,
+      "CHF": 0.798,
+      "CLP": 961.69,
+      "CNY": 7.13,
+      "COP": 3927.79,
+      "CRC": 503.96,
+      "CUP": 24.0,
+      "CVE": 94.75,
+      "CZK": 20.87,
+      "DJF": 177.72,
+      "DKK": 6.41,
+      "DOP": 63.07,
+      "DZD": 130.51,
+      "EGP": 47.64,
+      "ERN": 15.0,
+      "ETB": 146.87,
+      "EUR": 0.859,
+      "FJD": 2.28,
+      "FKP": 0.747,
+      "FOK": 6.41,
+      "GBP": 0.747,
+      "GEL": 2.71,
+      "GGP": 0.747,
+      "GHS": 11.26,
+      "GIP": 0.747,
+      "GMD": 73.53,
+      "GNF": 8702.91,
+      "GTQ": 7.66,
+      "GYD": 209.49,
+      "HKD": 7.77,
+      "HNL": 26.28,
+      "HRK": 6.47,
+      "HTG": 130.9,
+      "HUF": 335.57,
+      "IDR": 16580.57,
+      "ILS": 3.29,
+      "IMP": 0.747,
+      "INR": 88.01,
+      "IQD": 1312.19,
+      "IRR": 42350.39,
+      "ISK": 121.77,
+      "JEP": 0.747,
+      "JMD": 160.65,
+      "JOD": 0.709,
+      "JPY": 151.1,
+      "KES": 129.22,
+      "KGS": 87.53,
+      "KHR": 4027.63,
+      "KID": 1.54,
+      "KMF": 422.76,
+      "KRW": 1422.34,
+      "KWD": 0.307,
+      "KYD": 0.833,
+      "KZT": 538.78,
+      "LAK": 21762.68,
+      "LBP": 89500.0,
+      "LKR": 302.79,
+      "LRD": 183.09,
+      "LSL": 17.35,
+      "LYD": 5.45,
+      "MAD": 9.18,
+      "MDL": 16.9,
+      "MGA": 4491.37,
+      "MKD": 53.29,
+      "MMK": 2103.76,
+      "MNT": 3570.9,
+      "MOP": 8.01,
+      "MRU": 40.15,
+      "MUR": 45.47,
+      "MVR": 15.45,
+      "MWK": 1741.3,
+      "MXN": 18.46,
+      "MYR": 4.23,
+      "MZN": 63.74,
+      "NAD": 17.35,
+      "NGN": 1461.38,
+      "NIO": 36.81,
+      "NOK": 10.1,
+      "NPR": 140.82,
+      "NZD": 1.75,
+      "OMR": 0.384,
+      "PAB": 1.0,
+      "PEN": 3.42,
+      "PGK": 4.22,
+      "PHP": 58.13,
+      "PKR": 283.4,
+      "PLN": 3.66,
+      "PYG": 7062.95,
+      "QAR": 3.64,
+      "RON": 4.38,
+      "RSD": 100.78,
+      "RUB": 78.85,
+      "RWF": 1453.95,
+      "SAR": 3.75,
+      "SBD": 8.2,
+      "SCR": 14.28,
+      "SDG": 544.68,
+      "SEK": 9.48,
+      "SGD": 1.3,
+      "SHP": 0.747,
+      "SLE": 23.35,
+      "SLL": 23345.87,
+      "SOS": 571.47,
+      "SRD": 38.91,
+      "SSP": 4651.45,
+      "STN": 21.05,
+      "SYP": 12963.57,
+      "SZL": 17.35,
+      "THB": 32.56,
+      "TJS": 9.26,
+      "TMT": 3.5,
+      "TND": 2.93,
+      "TOP": 2.38,
+      "TRY": 41.87,
+      "TTD": 6.77,
+      "TVD": 1.54,
+      "TWD": 30.6,
+      "TZS": 2449.77,
+      "UAH": 41.79,
+      "UGX": 3436.25,
+      "UYU": 40.11,
+      "UZS": 12222.78,
+      "VES": 201.47,
+      "VND": 26270.14,
+      "VUV": 123.19,
+      "WST": 2.78,
+      "XAF": 563.67,
+      "XCD": 2.7,
+      "XCG": 1.79,
+      "XDR": 0.732,
+      "XOF": 563.67,
+      "XPF": 102.54,
+      "YER": 239.15,
+      "ZAR": 17.35,
+      "ZMW": 22.72,
+      "ZWL": 26.63
+    }
+  },
+  {
+    "location": {
+      "name": "London",
+      "region": "City of London, Greater London",
+      "country": "United Kingdom",
+      "lat": 51.5171,
+      "lon": -0.1062,
+      "tz_id": "Europe/London",
+      "localtime_epoch": 1760606115,
+      "localtime": "2025-10-16 10:15"
+    },
+    "current": {
+      "tempC": 12.3,
+      "condition": {
+        "text": "Overcast"
+      },
+      "windKph": 10.4,
+      "humidity": 88,
+      "lastUpdated": "2025-10-16 10:15",
+      "last_updated_epoch": 1760606100
+    }
+  },
+  {
+    "rates": {
+      "USD": 1.0,
+      "AED": 3.6725,
+      "AFN": 66.346666,
+      "ALL": 83.278938,
+      "AMD": 382.957233,
+      "ANG": 1.79,
+      "AOA": 921.13201,
+      "ARS": 1373.5,
+      "AUD": 1.536684,
+      "AWG": 1.79,
+      "AZN": 1.701881,
+      "BAM": 1.680675,
+      "BBD": 2.0,
+      "BDT": 121.795062,
+      "BGN": 1.680912,
+      "BHD": 0.376,
+      "BIF": 2950.720555,
+      "BMD": 1.0,
+      "BND": 1.296084,
+      "BOB": 6.936707,
+      "BRL": 5.457666,
+      "BSD": 1.0,
+      "BTN": 88.010965,
+      "BWP": 13.666103,
+      "BYN": 3.290145,
+      "BZD": 2.0,
+      "CAD": 1.404207,
+      "CDF": 2273.04849,
+      "CHF": 0.798124,
+      "CLP": 961.689439,
+      "CNY": 7.128169,
+      "COP": 3927.792402,
+      "CRC": 503.955892,
+      "CUP": 24.0,
+      "CVE": 94.752412,
+      "CZK": 20.866565,
+      "DJF": 177.721,
+      "DKK": 6.411583,
+      "DOP": 63.066515,
+      "DZD": 130.512633,
+      "EGP": 47.639837,
+      "ERN": 15.0,
+      "ETB": 146.874485,
+      "EUR": 0.859324,
+      "FJD": 2.276211,
+      "FKP": 0.747181,
+      "FOK": 6.41154,
+      "GBP": 0.74719,
+      "GEL": 2.711523,
+      "GGP": 0.747181,
+      "GHS": 11.262219,
+      "GIP": 0.747181,
+      "GMD": 73.531003,
+      "GNF": 8702.913956,
+      "GTQ": 7.66465,
+      "GYD": 209.493523,
+      "HKD": 7.774477,
+      "HNL": 26.278165,
+      "HRK": 6.474512,
+      "HTG": 130.904836,
+      "HUF": 335.570274,
+      "IDR": 16580.571792,
+      "ILS": 3.286232,
+      "IMP": 0.747181,
+      "INR": 88.011202,
+      "IQD": 1312.187488,
+      "IRR": 42350.393171,
+      "ISK": 121.774549,
+      "JEP": 0.747181,
+      "JMD": 160.645804,
+      "JOD": 0.709,
+      "JPY": 151.09674,
+      "KES": 129.224773,
+      "KGS": 87.526489,
+      "KHR": 4027.632347,
+      "KID": 1.536407,
+      "KMF": 422.75546,
+      "KRW": 1422.339413,
+      "KWD": 0.306961,
+      "KYD": 0.833333,
+      "KZT": 538.775534,
+      "LAK": 21762.677044,
+      "LBP": 89500.0,
+      "LKR": 302.789687,
+      "LRD": 183.090212,
+      "LSL": 17.345721,
+      "LYD": 5.454914,
+      "MAD": 9.178127,
+      "MDL": 16.903604,
+      "MGA": 4491.374304,
+      "MKD": 53.285578,
+      "MMK": 2103.764504,
+      "MNT": 3570.899948,
+      "MOP": 8.007711,
+      "MRU": 40.149803,
+      "MUR": 45.465749,
+      "MVR": 15.451042,
+      "MWK": 1741.295706,
+      "MXN": 18.464239,
+      "MYR": 4.230834,
+      "MZN": 63.741198,
+      "NAD": 17.345721,
+      "NGN": 1461.383323,
+      "NIO": 36.808432,
+      "NOK": 10.096297,
+      "NPR": 140.817544,
+      "NZD": 1.748808,
+      "OMR": 0.384497,
+      "PAB": 1.0,
+      "PEN": 3.418358,
+      "PGK": 4.220941,
+      "PHP": 58.131095,
+      "PKR": 283.399937,
+      "PLN": 3.655205,
+      "PYG": 7062.949367,
+      "QAR": 3.64,
+      "RON": 4.376694,
+      "RSD": 100.775114,
+      "RUB": 78.845732,
+      "RWF": 1453.954098,
+      "SAR": 3.75,
+      "SBD": 8.204586,
+      "SCR": 14.275171,
+      "SDG": 544.683466,
+      "SEK": 9.476545,
+      "SGD": 1.296096,
+      "SHP": 0.747181,
+      "SLE": 23.345872,
+      "SLL": 23345.871522,
+      "SOS": 571.465649,
+      "SRD": 38.913121,
+      "SSP": 4651.452257,
+      "STN": 21.053227,
+      "SYP": 12963.567929,
+      "SZL": 17.345721,
+      "THB": 32.558105,
+      "TJS": 9.258594,
+      "TMT": 3.504315,
+      "TND": 2.928446,
+      "TOP": 2.376492,
+      "TRY": 41.869428,
+      "TTD": 6.773742,
+      "TVD": 1.536407,
+      "TWD": 30.602233,
+      "TZS": 2449.771561,
+      "UAH": 41.79211,
+      "UGX": 3436.251351,
+      "UYU": 40.112782,
+      "UZS": 12222.780882,
+      "VES": 201.4665,
+      "VND": 26270.141241,
+      "VUV": 123.189176,
+      "WST": 2.778813,
+      "XAF": 563.673946,
+      "XCD": 2.7,
+      "XCG": 1.79,
+      "XDR": 0.732454,
+      "XOF": 563.673946,
+      "XPF": 102.543824,
+      "YER": 239.15386,
+      "ZAR": 17.34574,
+      "ZMW": 22.720911,
+      "ZWL": 26.6263
+    }
+  },
+  {
+    "status": "ok",
+    "totalResults": 30,
+    "articles": [
+      {
+        "source": {
+          "name": "Pokemon GO Hub"
+        },
+        "author": "kittypokemonsalot",
+        "title": "Get Ready For The New Leveling Up Journey: Level 80 is Here! - Pokémon GO Hub",
+        "url": "https://pokemongohub.net/post/news/get-ready-for-the-new-leveling-up-journey-level-80-is-here/",
+        "publishedAt": "2025-10-15T07:00:00Z"
+      },
+      {
+        "source": {
+          "name": "IGN"
+        },
+        "author": "Tom Phillips",
+        "title": "Pokémon Teraleak Reveals Unannounced Games, Seemingly Laying Out Franchise\u0027s Major Releases Through 2030 - IGN",
+        "url": "https://www.ign.com/articles/pokmon-teraleak-reveals-unannounced-games-seemingly-laying-out-franchises-major-releases-through-2030",
+        "publishedAt": "2025-10-15T03:47:35Z"
+      },
+      {
+        "source": {
+          "name": "Gematsu"
+        },
+        "author": "Sal Romano",
+        "title": "Free-to-play ‘Horrorverse’ tactical RPG shooter Rules of Engagement: The Grey State announced for PC - Gematsu",
+        "url": "https://www.gematsu.com/2025/10/free-to-play-horrorverse-tactical-rpg-shooter-rules-of-engagement-the-grey-state-announced-for-pc",
+        "publishedAt": "2025-10-15T02:25:28Z"
+      },
+      {
+        "source": {
+          "name": "Deadline"
+        },
+        "author": "Armando Tinoco",
+        "title": "Apple SVP On Why They Dropped The \"Plus\" From Apple TV \u0026 Hints At Subscriber Numbers - Deadline",
+        "url": "http://deadline.com/2025/10/apple-svp-drop-plus-apple-tv-rebrand-logo-1236585098/",
+        "publishedAt": "2025-10-15T00:30:00Z"
+      },
+      {
+        "source": {
+          "name": "Krebs on Security"
+        },
+        "title": "Patch Tuesday, October 2025 ‘End of 10’ Edition - Krebs on Security",
+        "url": "https://krebsonsecurity.com/2025/10/patch-tuesday-october-2025-end-of-10-edition/",
+        "publishedAt": "2025-10-14T23:07:40Z"
+      },
+      {
+        "source": {
+          "name": "The Verge"
+        },
+        "author": "Jay Peters",
+        "title": "Samsung officially teases Moohan headset launch for next week - The Verge",
+        "url": "https://www.theverge.com/news/799607/samsung-galaxy-event-project-moohan-android-xr-event-date-worlds-wide-open",
+        "publishedAt": "2025-10-14T23:00:51Z"
+      },
+      {
+        "source": {
+          "name": "9to5google.com"
+        },
+        "author": "Andrew Romero",
+        "title": "Pixel 10 Pro Fold bends and breaks in durability test, just like its predecessors - 9to5Google",
+        "url": "http://9to5google.com/2025/10/14/pixel-10-pro-fold-durability-test/",
+        "publishedAt": "2025-10-14T20:59:00Z"
+      },
+      {
+        "source": {
+          "name": "TechCrunch"
+        },
+        "author": "Tim De Chant",
+        "title": "Exclusive: Inaudible sound might be the next frontier in wildfire defense - TechCrunch",
+        "url": "https://techcrunch.com/2025/10/14/inaudible-sound-might-be-the-next-frontier-in-wildfire-defense/",
+        "publishedAt": "2025-10-14T19:54:34Z"
+      },
+      {
+        "source": {
+          "name": "AppleInsider"
+        },
+        "author": "Malcolm Owen",
+        "title": "New powerful M5 MacBook Pro teased by Greg Joswiak - AppleInsider",
+        "url": "https://appleinsider.com/articles/25/10/14/new-powerful-m5-macbook-pro-teased-by-greg-joswiak",
+        "publishedAt": "2025-10-14T19:20:00Z"
+      },
+      {
+        "source": {
+          "name": "Xbox.com"
+        },
+        "author": "Xbox Wire",
+        "title": "Just Dance 2026 Edition: Go Hands-Free with the All-New Camera Controller - Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2025/10/14/just-dance-2026-camera-controller/",
+        "publishedAt": "2025-10-14T19:03:09Z"
+      },
+      {
+        "source": {
+          "name": "Substack.com"
+        },
+        "author": "Rhys Elliott",
+        "title": "Battlefield 6 is a smash-hit launch: 6.5m+ sold and counting - Substack",
+        "url": "https://alineaanalytics.substack.com/p/battlefield-6-is-a-smash-hit-launch",
+        "publishedAt": "2025-10-14T18:01:00Z"
+      },
+      {
+        "source": {
+          "name": "Kotaku"
+        },
+        "author": "Ethan Gach",
+        "title": "Borderlands 4 Discounted A Month After Launch Despite Boss\u0027 Warning - Kotaku",
+        "url": "https://kotaku.com/borderlands-4-sale-discount-everwild-leak-helldivers-performance-2000635349",
+        "publishedAt": "2025-10-14T17:24:21Z"
+      },
+      {
+        "source": {
+          "name": "MacRumors"
+        },
+        "author": "Juli Clover",
+        "title": "Apple Seeds Third Public Betas of iOS 26.1, iPadOS 26.1 and macOS Tahoe 26.1 - MacRumors",
+        "url": "https://www.macrumors.com/2025/10/14/apple-seeds-ios-26-1-public-beta-3/",
+        "publishedAt": "2025-10-14T17:16:48Z"
+      },
+      {
+        "source": {
+          "name": "ZDNet"
+        },
+        "author": "Lance Whitney",
+        "title": "You can test Microsoft\u0027s new in-house AI image generator model now - here\u0027s how - ZDNET",
+        "url": "https://www.zdnet.com/article/you-can-test-microsofts-new-in-house-ai-image-generator-model-now-heres-how/",
+        "publishedAt": "2025-10-14T15:52:00Z"
+      },
+      {
+        "source": {
+          "name": "Eurogamer.net"
+        },
+        "author": "Ed Nightingale",
+        "title": "Pokémon TCG Pocket updates will soon make completing your collection easier, as mobile game approaches first anniversary - Eurogamer",
+        "url": "https://www.eurogamer.net/pokemon-tcg-pocket-updates-will-soon-make-completing-your-collection-easier-as-mobile-game-approaches-first-anniversary",
+        "publishedAt": "2025-10-14T14:27:56Z"
+      },
+      {
+        "source": {
+          "name": "Eurogamer.net"
+        },
+        "author": "Connor Makar",
+        "title": "Call of Duty only exists because \"EA were dicks\", claims Battlefield lead Vince Zampella - Eurogamer",
+        "url": "https://www.eurogamer.net/call-of-duty-only-exists-because-ea-were-dicks-claims-battlefield-lead-vince-zampella",
+        "publishedAt": "2025-10-14T13:50:48Z"
+      },
+      {
+        "source": {
+          "name": "Vice News"
+        },
+        "author": "Brent Koepp",
+        "title": "Pokémon Legends Z-A Mega Starters Leaked: Stats and New Mega Evolutions Revealed - VICE",
+        "url": "http://www.vice.com/en/article/pokemon-legends-z-a-mega-starters-leaked-stats-and-new-mega-evolutions-revealed/",
+        "publishedAt": "2025-10-14T12:39:07Z"
+      },
+      {
+        "source": {
+          "name": "Novacrystallis.com"
+        },
+        "author": "Tony Garsow",
+        "title": "Dissidia Duellum Final Fantasy announced for iOS/Android, releasing in 2026 - Nova Crystallis",
+        "url": "https://novacrystallis.com/2025/10/dissidia-duellum-final-fantasy-announced-for-ios-android/",
+        "publishedAt": "2025-10-14T11:37:30Z"
+      }
+    ]
+  },
+  {
+    "location": {
+      "name": "New York",
+      "region": "New York",
+      "country": "United States of America",
+      "lat": 40.7142,
+      "lon": -74.0064,
+      "tz_id": "America/New_York",
+      "localtime_epoch": 1760605975,
+      "localtime": "2025-10-16 05:12"
+    },
+    "current": {
+      "tempC": 10.1,
+      "condition": {
+        "text": "Clear"
+      },
+      "windKph": 15.1,
+      "humidity": 52,
+      "lastUpdated": "2025-10-16 05:00",
+      "last_updated_epoch": 1760605200
+    }
+  },
+  {
+    "status": "ok",
+    "totalResults": 0,
+    "articles": []
+  },
+  {
+    "location": {
+      "name": "Tokyo",
+      "region": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6895,
+      "lon": 139.6917,
+      "tz_id": "Asia/Tokyo",
+      "localtime_epoch": 1760606470,
+      "localtime": "2025-10-16 18:21"
+    },
+    "current": {
+      "tempC": 21.3,
+      "condition": {
+        "text": "Partly cloudy"
+      },
+      "windKph": 12.2,
+      "humidity": 94,
+      "lastUpdated": "2025-10-16 18:15",
+      "last_updated_epoch": 1760606100
+    }
+  },
+  {
+    "location": {
+      "name": "Sydney",
+      "region": "New South Wales",
+      "country": "Australia",
+      "lat": -33.8833,
+      "lon": 151.2167,
+      "tz_id": "Australia/Sydney",
+      "localtime_epoch": 1760605980,
+      "localtime": "2025-10-16 20:13"
+    },
+    "current": {
+      "tempC": 24.2,
+      "condition": {
+        "text": "Clear"
+      },
+      "windKph": 21.2,
+      "humidity": 65,
+      "lastUpdated": "2025-10-16 20:00",
+      "last_updated_epoch": 1760605200
+    }
+  },
+  {},
+  {},
+  {
+    "date": "2025-01-01",
+    "rates": {
+      "EUR": 0.9
+    }
+  },
+  {
+    "location": {
+      "name": "Moscow",
+      "region": "Moscow City",
+      "country": "Russia",
+      "lat": 55.7522,
+      "lon": 37.6156,
+      "tz_id": "Europe/Moscow",
+      "localtime_epoch": 1760635913,
+      "localtime": "2025-10-16 20:31"
+    },
+    "current": {
+      "tempC": 5.4,
+      "condition": {
+        "text": "Overcast"
+      },
+      "windKph": 15.5,
+      "humidity": 93,
+      "lastUpdated": "2025-10-16 20:30",
+      "last_updated_epoch": 1760635800
+    }
+  },
+  {
+    "date": "2025-10-16",
+    "rates": {
+      "USD": 1.0,
+      "AED": 3.67,
+      "AFN": 66.35,
+      "ALL": 83.28,
+      "AMD": 382.96,
+      "ANG": 1.79,
+      "AOA": 921.13,
+      "ARS": 1373.5,
+      "AUD": 1.54,
+      "AWG": 1.79,
+      "AZN": 1.7,
+      "BAM": 1.68,
+      "BBD": 2.0,
+      "BDT": 121.8,
+      "BGN": 1.68,
+      "BHD": 0.376,
+      "BIF": 2950.72,
+      "BMD": 1.0,
+      "BND": 1.3,
+      "BOB": 6.94,
+      "BRL": 5.46,
+      "BSD": 1.0,
+      "BTN": 88.01,
+      "BWP": 13.67,
+      "BYN": 3.29,
+      "BZD": 2.0,
+      "CAD": 1.4,
+      "CDF": 2273.05,
+      "CHF": 0.798,
+      "CLP": 961.69,
+      "CNY": 7.13,
+      "COP": 3927.79,
+      "CRC": 503.96,
+      "CUP": 24.0,
+      "CVE": 94.75,
+      "CZK": 20.87,
+      "DJF": 177.72,
+      "DKK": 6.41,
+      "DOP": 63.07,
+      "DZD": 130.51,
+      "EGP": 47.64,
+      "ERN": 15.0,
+      "ETB": 146.87,
+      "EUR": 0.859,
+      "FJD": 2.28,
+      "FKP": 0.747,
+      "FOK": 6.41,
+      "GBP": 0.747,
+      "GEL": 2.71,
+      "GGP": 0.747,
+      "GHS": 11.26,
+      "GIP": 0.747,
+      "GMD": 73.53,
+      "GNF": 8702.91,
+      "GTQ": 7.66,
+      "GYD": 209.49,
+      "HKD": 7.77,
+      "HNL": 26.28,
+      "HRK": 6.47,
+      "HTG": 130.9,
+      "HUF": 335.57,
+      "IDR": 16580.57,
+      "ILS": 3.29,
+      "IMP": 0.747,
+      "INR": 88.01,
+      "IQD": 1312.19,
+      "IRR": 42350.39,
+      "ISK": 121.77,
+      "JEP": 0.747,
+      "JMD": 160.65,
+      "JOD": 0.709,
+      "JPY": 151.1,
+      "KES": 129.22,
+      "KGS": 87.53,
+      "KHR": 4027.63,
+      "KID": 1.54,
+      "KMF": 422.76,
+      "KRW": 1422.34,
+      "KWD": 0.307,
+      "KYD": 0.833,
+      "KZT": 538.78,
+      "LAK": 21762.68,
+      "LBP": 89500.0,
+      "LKR": 302.79,
+      "LRD": 183.09,
+      "LSL": 17.35,
+      "LYD": 5.45,
+      "MAD": 9.18,
+      "MDL": 16.9,
+      "MGA": 4491.37,
+      "MKD": 53.29,
+      "MMK": 2103.76,
+      "MNT": 3570.9,
+      "MOP": 8.01,
+      "MRU": 40.15,
+      "MUR": 45.47,
+      "MVR": 15.45,
+      "MWK": 1741.3,
+      "MXN": 18.46,
+      "MYR": 4.23,
+      "MZN": 63.74,
+      "NAD": 17.35,
+      "NGN": 1461.38,
+      "NIO": 36.81,
+      "NOK": 10.1,
+      "NPR": 140.82,
+      "NZD": 1.75,
+      "OMR": 0.384,
+      "PAB": 1.0,
+      "PEN": 3.42,
+      "PGK": 4.22,
+      "PHP": 58.13,
+      "PKR": 283.4,
+      "PLN": 3.66,
+      "PYG": 7062.95,
+      "QAR": 3.64,
+      "RON": 4.38,
+      "RSD": 100.78,
+      "RUB": 78.85,
+      "RWF": 1453.95,
+      "SAR": 3.75,
+      "SBD": 8.2,
+      "SCR": 14.28,
+      "SDG": 544.68,
+      "SEK": 9.48,
+      "SGD": 1.3,
+      "SHP": 0.747,
+      "SLE": 23.35,
+      "SLL": 23345.87,
+      "SOS": 571.47,
+      "SRD": 38.91,
+      "SSP": 4651.45,
+      "STN": 21.05,
+      "SYP": 12963.57,
+      "SZL": 17.35,
+      "THB": 32.56,
+      "TJS": 9.26,
+      "TMT": 3.5,
+      "TND": 2.93,
+      "TOP": 2.38,
+      "TRY": 41.87,
+      "TTD": 6.77,
+      "TVD": 1.54,
+      "TWD": 30.6,
+      "TZS": 2449.77,
+      "UAH": 41.79,
+      "UGX": 3436.25,
+      "UYU": 40.11,
+      "UZS": 12222.78,
+      "VES": 201.47,
+      "VND": 26270.14,
+      "VUV": 123.19,
+      "WST": 2.78,
+      "XAF": 563.67,
+      "XCD": 2.7,
+      "XCG": 1.79,
+      "XDR": 0.732,
+      "XOF": 563.67,
+      "XPF": 102.54,
+      "YER": 239.15,
+      "ZAR": 17.35,
+      "ZMW": 22.72,
+      "ZWL": 26.63
+    }
+  },
+  {
+    "status": "ok",
+    "totalResults": 30,
+    "articles": [
+      {
+        "source": {
+          "name": "CNBC"
+        },
+        "author": "Kevin Breuninger",
+        "title": "Trump admin federal job cuts likely to be \u0027north of 10,000,\u0027 Vought says - CNBC",
+        "url": "https://www.cnbc.com/2025/10/15/trump-government-shutdown-jobs-vought.html",
+        "publishedAt": "2025-10-15T17:57:34Z"
+      },
+      {
+        "source": {
+          "name": "Financial Times"
+        },
+        "author": "Demetri Sevastopulo",
+        "title": "US warns world will ‘decouple’ from China if it imposes new export controls - Financial Times",
+        "url": "https://www.ft.com/content/15a957a7-104e-431a-807e-441e5c2c753f",
+        "publishedAt": "2025-10-15T17:19:37Z"
+      },
+      {
+        "source": {
+          "name": "Politico"
+        },
+        "author": "Zach Montellaro, Josh Gerstein, Andrew Howard",
+        "title": "Conservative justices seem poised to weaken Voting Rights Act - Politico",
+        "url": "https://www.politico.com/news/2025/10/15/supreme-court-voting-rights-act-argument-00609187",
+        "publishedAt": "2025-10-15T17:08:29Z"
+      },
+      {
+        "source": {
+          "name": "ABC News"
+        },
+        "author": "ABC News - Breaking News, Latest News and Videos",
+        "title": "New York confirms 1st locally acquired case of chikungunya virus in 6 years in US - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://abcnews.go.com/Health/new-york-confirms-1st-locally-acquired-case-chikungunya/story?id\\\\u003d126539403",
+        "publishedAt": "2025-10-15T16:51:20Z"
+      },
+      {
+        "source": {
+          "name": "Yahoo Entertainment"
+        },
+        "author": "Dylan Stableford",
+        "title": "D\u0027Angelo dead at 51: Tributes pour in for Grammy-winning R\u0026B singer and \u0027visionary\u0027 neo-soul icon - Yahoo",
+        "url": "https://www.yahoo.com/entertainment/music/article/dangelo-dead-at-51-tributes-pour-in-for-grammy-winning-rb-singer-and-visionary-neo-soul-icon-163115142.html",
+        "publishedAt": "2025-10-15T16:27:52Z"
+      },
+      {
+        "source": {
+          "name": "ABC News"
+        },
+        "author": "ABC News - Breaking News, Latest News and Videos",
+        "title": "What to know about the Trump administration\u0027s $20B bailout for Argentina - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://abcnews.go.com/Politics/trump-administrations-20b-bailout-argentina/story?id\\\\u003d126513232",
+        "publishedAt": "2025-10-15T16:24:15Z"
+      },
+      {
+        "source": {
+          "name": "CNN"
+        },
+        "author": "Katie Hunt",
+        "title": "First known hand fossils of extinct human relative reveal ‘surprising’ features - CNN",
+        "url": "https://www.cnn.com/2025/10/15/science/fossil-kenya-extinct-human-hand",
+        "publishedAt": "2025-10-15T15:00:51Z"
+      },
+      {
+        "source": {
+          "name": "Variety"
+        },
+        "author": "Adam B. Vary",
+        "title": "Saying Goodbye to ‘Stranger Things’: The Duffer Brothers Tell All on Season 5 Secrets, the Tearful Finale and Leaving Netflix for Paramount (EXCLUSIVE) - Variety",
+        "url": "https://variety.com/2025/tv/features/stranger-things-5-duffer-bros-ending-spinoffs-1236551615/",
+        "publishedAt": "2025-10-15T15:00:00Z"
+      },
+      {
+        "source": {
+          "name": "NBC News"
+        },
+        "author": "The Associated Press",
+        "title": "Major airports refuse to play Kristi Noem\u0027s video blaming Democrats for the shutdown - NBC News",
+        "url": "https://www.nbcnews.com/politics/supreme-court/major-airports-refuse-play-kristi-noems-video-blaming-democrats-shutdo-rcna237765",
+        "publishedAt": "2025-10-15T14:21:02Z"
+      },
+      {
+        "source": {
+          "name": "Axios"
+        },
+        "author": "Avery Lotz",
+        "title": "Hamas still hasn\u0027t returned these hostages\u0027 bodies from Gaza - Axios",
+        "url": "https://www.axios.com/2025/10/15/hostages-hamas-bodies-gaza-israel-ceasefire-deal",
+        "publishedAt": "2025-10-15T13:56:12Z"
+      },
+      {
+        "source": {
+          "name": "CNET"
+        },
+        "author": "See full bio",
+        "title": "You Might Actually Be Able to Upgrade Your \u0027Incompatible\u0027 Windows 10 PC to Windows 11 for Free. Here\u0027s How - CNET",
+        "url": "https://www.cnet.com/tech/computing/you-might-actually-be-able-to-upgrade-your-incompatible-windows-10-pc-to-windows-11-for-free-heres-how/",
+        "publishedAt": "2025-10-15T13:40:00Z"
+      },
+      {
+        "source": {
+          "name": "The Wall Street Journal"
+        },
+        "author": "The Wall Street Journal",
+        "title": "Stock Market Today: Dow Opens 250 Points Higher; Morgan Stanley, Bank of America Earnings Land — Live Updates - The Wall Street Journal",
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-10-15-2025",
+        "publishedAt": "2025-10-15T13:38:00Z"
+      },
+      {
+        "source": {
+          "name": "Eonline.com"
+        },
+        "title": "Kim Kardashian Details \"Unsettling Feeling\" That Led to Kanye \"Ye\" West Divorce - E! Online",
+        "url": "https://www.eonline.com/news/1423844/kim-kardashian-on-kanye-ye-west-divorce",
+        "publishedAt": "2025-10-15T13:21:00Z"
+      },
+      {
+        "source": {
+          "name": "Ars Technica"
+        },
+        "author": "Kyle Orland",
+        "title": "ROG Xbox Ally X: The Ars Technica review - Ars Technica",
+        "url": "https://arstechnica.com/gaming/2025/10/rog-xbox-ally-x-the-ars-technica-review/",
+        "publishedAt": "2025-10-15T13:00:23Z"
+      },
+      {
+        "source": {
+          "name": "NPR"
+        },
+        "author": "Jonathan Lambert",
+        "title": "Study: We\u0027re losing the war against drug-resistant infections faster than we thought - NPR",
+        "url": "https://www.npr.org/sections/goats-and-soda/2025/10/15/g-s1-93449/antibiotic-resistance-bacteria",
+        "publishedAt": "2025-10-15T12:13:56Z"
+      },
+      {
+        "source": {
+          "name": "nj.com"
+        },
+        "author": "Katherine Rodriguez | NJ Advance Media for NJ.com",
+        "title": "U.S. warns tourists to ‘reconsider travel’ to this popular island vacation spot - NJ.com",
+        "url": "https://www.nj.com/news/2025/10/us-warns-tourists-to-reconsider-travel-to-this-popular-island-vacation-spot.html",
+        "publishedAt": "2025-10-15T11:15:00Z"
+      }
+    ]
+  },
+  {
+    "location": {
+      "name": "London",
+      "region": "City of London, Greater London",
+      "country": "United Kingdom",
+      "lat": 51.5171,
+      "lon": -0.1062,
+      "tz_id": "Europe/London",
+      "localtime_epoch": 1760636668,
+      "localtime": "2025-10-16 18:44"
+    },
+    "current": {
+      "tempC": 15.1,
+      "condition": {
+        "text": "Partly cloudy"
+      },
+      "windKph": 7.2,
+      "humidity": 67,
+      "lastUpdated": "2025-10-16 18:30",
+      "last_updated_epoch": 1760635800
+    }
+  },
+  {
+    "status": "ok",
+    "totalResults": 37,
+    "articles": [
+      {
+        "source": {
+          "name": "Tom\u0027s Guide"
+        },
+        "author": "Darragh Murphy",
+        "title": "Windows 10 End of Life: Microsoft releases final update — everything you need to know - Tom\u0027s Guide",
+        "url": "https://www.tomsguide.com/news/live/windows-10-end-of-support-2025",
+        "publishedAt": "2025-10-15T18:36:15Z"
+      },
+      {
+        "source": {
+          "name": "Kotaku"
+        },
+        "author": "Zack Zwiezen",
+        "title": "New PvZ Replanted Trailer Is Very Cringey And Not Good - Kotaku",
+        "url": "https://kotaku.com/new-plants-vs-zombies-remastered-replanted-trailer-cringe-fake-twitch-stream-2000635689",
+        "publishedAt": "2025-10-15T17:39:02Z"
+      },
+      {
+        "source": {
+          "name": "Hollywood Reporter"
+        },
+        "author": "Winston Cho",
+        "title": "How Sam Altman Played Hollywood With OpenAI\u0027s Sora 2 - The Hollywood Reporter",
+        "url": "http://www.hollywoodreporter.com/business/business-news/sam-altman-openai-sora-agencies-talent-1236401618/",
+        "publishedAt": "2025-10-15T13:52:34Z"
+      },
+      {
+        "source": {
+          "name": "Forbes"
+        },
+        "author": "Paul Tassi",
+        "title": "‘Borderlands 4’ Is On Sale After A Month As It Trails ‘Borderlands 3’ - Forbes",
+        "url": "https://www.forbes.com/sites/paultassi/2025/10/15/borderlands-4-is-on-sale-after-a-month-as-it-trails-borderlands-3/",
+        "publishedAt": "2025-10-15T13:44:55Z"
+      },
+      {
+        "source": {
+          "name": "Roblox.com"
+        },
+        "author": "Rajiv Bhatia, Vice President, Product",
+        "title": "Roblox Everywhere: Bringing Roblox to Two New Platforms - Roblox",
+        "url": "https://corp.roblox.com/newsroom/2025/10/roblox-everywhere-bringing-roblox-two-new-platforms",
+        "publishedAt": "2025-10-15T13:43:51Z"
+      },
+      {
+        "source": {
+          "name": "Ars Technica"
+        },
+        "author": "Kyle Orland",
+        "title": "ROG Xbox Ally X: The Ars Technica review - Ars Technica",
+        "url": "https://arstechnica.com/gaming/2025/10/rog-xbox-ally-x-the-ars-technica-review/",
+        "publishedAt": "2025-10-15T13:00:23Z"
+      },
+      {
+        "source": {
+          "name": "GamesIndustry.biz"
+        },
+        "author": "Sophie McEvoy",
+        "title": "Battlefield 6 sells over 7m units across PC and console in five days - GamesIndustry.biz",
+        "url": "https://www.gamesindustry.biz/battlefield-6-sells-over-7m-units-across-pc-and-console-in-five-days",
+        "publishedAt": "2025-10-15T12:51:27Z"
+      },
+      {
+        "source": {
+          "name": "Nintendo Life"
+        },
+        "author": "Ollie Reynolds",
+        "title": "Banjo-Kazooie Director Marks Departure From Rare With A Poem - Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2025/10/banjo-kazooie-director-marks-departure-from-rare-with-a-poem",
+        "publishedAt": "2025-10-15T11:30:00Z"
+      },
+      {
+        "source": {
+          "name": "MacRumors"
+        },
+        "author": "Hartley Charlton",
+        "title": "iPhone 18 Pro\u0027s Major Camera Upgrade to Be Variable Aperture - MacRumors",
+        "url": "https://www.macrumors.com/2025/10/15/iphone-18-pros-major-camera-upgrade/",
+        "publishedAt": "2025-10-15T10:30:38Z"
+      },
+      {
+        "source": {
+          "name": "The Verge"
+        },
+        "author": "Tom Warren",
+        "title": "These are the Office icons Microsoft rejected - The Verge",
+        "url": "https://www.theverge.com/news/799736/microsoft-office-icons-test-versions",
+        "publishedAt": "2025-10-15T10:09:41Z"
+      },
+      {
+        "source": {
+          "name": "Internet"
+        },
+        "author": "The Hacker News",
+        "title": "Two New Windows Zero-Days Exploited in the Wild — One Affects Every Version Ever Shipped - The Hacker News",
+        "url": "https://thehackernews.com/2025/10/two-new-windows-zero-days-exploited-in.html",
+        "publishedAt": "2025-10-15T09:23:00Z"
+      },
+      {
+        "source": {
+          "name": "The Verge"
+        },
+        "author": "Jess Weatherbed",
+        "title": "Apple exec on Apple TV rebranding: ‘let’s just do it’ - The Verge",
+        "url": "https://www.theverge.com/news/799725/apple-tv-streaming-rebrand-eddy-cue",
+        "publishedAt": "2025-10-15T09:03:09Z"
+      },
+      {
+        "source": {
+          "name": "VentureBeat"
+        },
+        "author": "Michael Nuñez",
+        "title": "Dfinity launches Caffeine, an AI platform that builds production apps from natural language prompts - VentureBeat",
+        "url": "https://venturebeat.com/ai/dfinity-launches-caffeine-an-ai-platform-that-builds-production-apps-from",
+        "publishedAt": "2025-10-15T09:00:21Z"
+      },
+      {
+        "source": {
+          "name": "IGN"
+        },
+        "author": "Robert Anderson",
+        "title": "Amazon Has Dropped the Price of Xbox Game Pass Ultimate Again (Yes, Really) - IGN",
+        "url": "https://www.ign.com/articles/amazon-best-price-on-xbox-game-pass-ultimate-new-price-hike-2025",
+        "publishedAt": "2025-10-15T08:03:57Z"
+      },
+      {
+        "source": {
+          "name": "XDA Developers"
+        },
+        "author": "Simon Batt",
+        "title": "Microsoft hints at \"something big\" coming this Thursday, and I have a nasty feeling I know what it is - XDA",
+        "url": "https://www.xda-developers.com/microsoft-something-big-coming-this-thursday/",
+        "publishedAt": "2025-10-15T03:57:45Z"
+      },
+      {
+        "source": {
+          "name": "Mashable"
+        },
+        "author": "Chris Taylor",
+        "title": "Samsung to launch Project Moohan at October Galaxy event - Mashable",
+        "url": "https://mashable.com/article/samsung-project-moohan-launch",
+        "publishedAt": "2025-10-14T23:42:42Z"
+      },
+      {
+        "source": {
+          "name": "Futurism"
+        },
+        "author": "Frank Landymore",
+        "title": "Over 50 Percent of the Internet Is Now AI Slop, New Data Finds - Futurism",
+        "url": "https://futurism.com/artificial-intelligence/over-50-percent-internet-ai-slop",
+        "publishedAt": "2025-10-14T21:13:21Z"
+      },
+      {
+        "source": {
+          "name": "9to5google.com"
+        },
+        "author": "Andrew Romero",
+        "title": "Pixel 10 Pro Fold bends and breaks in durability test, just like its predecessors - 9to5Google",
+        "url": "http://9to5google.com/2025/10/14/pixel-10-pro-fold-durability-test/",
+        "publishedAt": "2025-10-14T20:59:00Z"
+      },
+      {
+        "source": {
+          "name": "Mashable"
+        },
+        "author": "Samantha Mangino",
+        "title": "Kobo just got a very cool new accessory — a remote for your e-reader - Mashable",
+        "url": "https://mashable.com/article/kobo-e-reader-remote-launch",
+        "publishedAt": "2025-10-14T20:36:10Z"
+      }
+    ]
+  },
+  {
+    "rates": {
+      "USD": 1.0,
+      "AED": 3.6725,
+      "AFN": 66.346666,
+      "ALL": 83.278938,
+      "AMD": 382.957233,
+      "ANG": 1.79,
+      "AOA": 921.13201,
+      "ARS": 1373.5,
+      "AUD": 1.536684,
+      "AWG": 1.79,
+      "AZN": 1.701881,
+      "BAM": 1.680675,
+      "BBD": 2.0,
+      "BDT": 121.795062,
+      "BGN": 1.680912,
+      "BHD": 0.376,
+      "BIF": 2950.720555,
+      "BMD": 1.0,
+      "BND": 1.296084,
+      "BOB": 6.936707,
+      "BRL": 5.457666,
+      "BSD": 1.0,
+      "BTN": 88.010965,
+      "BWP": 13.666103,
+      "BYN": 3.290145,
+      "BZD": 2.0,
+      "CAD": 1.404207,
+      "CDF": 2273.04849,
+      "CHF": 0.798124,
+      "CLP": 961.689439,
+      "CNY": 7.128169,
+      "COP": 3927.792402,
+      "CRC": 503.955892,
+      "CUP": 24.0,
+      "CVE": 94.752412,
+      "CZK": 20.866565,
+      "DJF": 177.721,
+      "DKK": 6.411583,
+      "DOP": 63.066515,
+      "DZD": 130.512633,
+      "EGP": 47.639837,
+      "ERN": 15.0,
+      "ETB": 146.874485,
+      "EUR": 0.859324,
+      "FJD": 2.276211,
+      "FKP": 0.747181,
+      "FOK": 6.41154,
+      "GBP": 0.74719,
+      "GEL": 2.711523,
+      "GGP": 0.747181,
+      "GHS": 11.262219,
+      "GIP": 0.747181,
+      "GMD": 73.531003,
+      "GNF": 8702.913956,
+      "GTQ": 7.66465,
+      "GYD": 209.493523,
+      "HKD": 7.774477,
+      "HNL": 26.278165,
+      "HRK": 6.474512,
+      "HTG": 130.904836,
+      "HUF": 335.570274,
+      "IDR": 16580.571792,
+      "ILS": 3.286232,
+      "IMP": 0.747181,
+      "INR": 88.011202,
+      "IQD": 1312.187488,
+      "IRR": 42350.393171,
+      "ISK": 121.774549,
+      "JEP": 0.747181,
+      "JMD": 160.645804,
+      "JOD": 0.709,
+      "JPY": 151.09674,
+      "KES": 129.224773,
+      "KGS": 87.526489,
+      "KHR": 4027.632347,
+      "KID": 1.536407,
+      "KMF": 422.75546,
+      "KRW": 1422.339413,
+      "KWD": 0.306961,
+      "KYD": 0.833333,
+      "KZT": 538.775534,
+      "LAK": 21762.677044,
+      "LBP": 89500.0,
+      "LKR": 302.789687,
+      "LRD": 183.090212,
+      "LSL": 17.345721,
+      "LYD": 5.454914,
+      "MAD": 9.178127,
+      "MDL": 16.903604,
+      "MGA": 4491.374304,
+      "MKD": 53.285578,
+      "MMK": 2103.764504,
+      "MNT": 3570.899948,
+      "MOP": 8.007711,
+      "MRU": 40.149803,
+      "MUR": 45.465749,
+      "MVR": 15.451042,
+      "MWK": 1741.295706,
+      "MXN": 18.464239,
+      "MYR": 4.230834,
+      "MZN": 63.741198,
+      "NAD": 17.345721,
+      "NGN": 1461.383323,
+      "NIO": 36.808432,
+      "NOK": 10.096297,
+      "NPR": 140.817544,
+      "NZD": 1.748808,
+      "OMR": 0.384497,
+      "PAB": 1.0,
+      "PEN": 3.418358,
+      "PGK": 4.220941,
+      "PHP": 58.131095,
+      "PKR": 283.399937,
+      "PLN": 3.655205,
+      "PYG": 7062.949367,
+      "QAR": 3.64,
+      "RON": 4.376694,
+      "RSD": 100.775114,
+      "RUB": 78.845732,
+      "RWF": 1453.954098,
+      "SAR": 3.75,
+      "SBD": 8.204586,
+      "SCR": 14.275171,
+      "SDG": 544.683466,
+      "SEK": 9.476545,
+      "SGD": 1.296096,
+      "SHP": 0.747181,
+      "SLE": 23.345872,
+      "SLL": 23345.871522,
+      "SOS": 571.465649,
+      "SRD": 38.913121,
+      "SSP": 4651.452257,
+      "STN": 21.053227,
+      "SYP": 12963.567929,
+      "SZL": 17.345721,
+      "THB": 32.558105,
+      "TJS": 9.258594,
+      "TMT": 3.504315,
+      "TND": 2.928446,
+      "TOP": 2.376492,
+      "TRY": 41.869428,
+      "TTD": 6.773742,
+      "TVD": 1.536407,
+      "TWD": 30.602233,
+      "TZS": 2449.771561,
+      "UAH": 41.79211,
+      "UGX": 3436.251351,
+      "UYU": 40.112782,
+      "UZS": 12222.780882,
+      "VES": 201.4665,
+      "VND": 26270.141241,
+      "VUV": 123.189176,
+      "WST": 2.778813,
+      "XAF": 563.673946,
+      "XCD": 2.7,
+      "XCG": 1.79,
+      "XDR": 0.732454,
+      "XOF": 563.673946,
+      "XPF": 102.543824,
+      "YER": 239.15386,
+      "ZAR": 17.34574,
+      "ZMW": 22.720911,
+      "ZWL": 26.6263
+    }
+  },
+  {
+    "location": {
+      "name": "New York",
+      "region": "New York",
+      "country": "United States of America",
+      "lat": 40.7142,
+      "lon": -74.0064,
+      "tz_id": "America/New_York",
+      "localtime_epoch": 1760637030,
+      "localtime": "2025-10-16 13:50"
+    },
+    "current": {
+      "tempC": 13.3,
+      "condition": {
+        "text": "Sunny"
+      },
+      "windKph": 23.0,
+      "humidity": 28,
+      "lastUpdated": "2025-10-16 13:45",
+      "last_updated_epoch": 1760636700
+    }
+  },
+  {
+    "status": "ok",
+    "totalResults": 0,
+    "articles": []
+  },
+  {
+    "location": {
+      "name": "Tokyo",
+      "region": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6895,
+      "lon": 139.6917,
+      "tz_id": "Asia/Tokyo",
+      "localtime_epoch": 1760636673,
+      "localtime": "2025-10-17 02:44"
+    },
+    "current": {
+      "tempC": 20.4,
+      "condition": {
+        "text": "Partly Cloudy"
+      },
+      "windKph": 14.8,
+      "humidity": 88,
+      "lastUpdated": "2025-10-17 02:30",
+      "last_updated_epoch": 1760635800
+    }
+  },
+  {
+    "location": {
+      "name": "Sydney",
+      "region": "New South Wales",
+      "country": "Australia",
+      "lat": -33.8833,
+      "lon": 151.2167,
+      "tz_id": "Australia/Sydney",
+      "localtime_epoch": 1760637036,
+      "localtime": "2025-10-17 04:50"
+    },
+    "current": {
+      "tempC": 22.3,
+      "condition": {
+        "text": "Clear"
+      },
+      "windKph": 11.9,
+      "humidity": 61,
+      "lastUpdated": "2025-10-17 04:45",
+      "last_updated_epoch": 1760636700
+    }
+  }
+]
